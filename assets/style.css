@@ -385,14 +385,15 @@ html[lang="en"] [data-lang="ja"] {
 
 .hero-phones {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 16px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
   width: 100%;
-  max-width: 460px;
+  max-width: 540px;
+  align-items: center;
 }
 
 .hero-phone-card {
-  border-radius: 20px;
+  border-radius: 16px;
   overflow: hidden;
   border: 1px solid rgba(255, 255, 255, 0.16);
   box-shadow: var(--shadow-lg);
@@ -402,7 +403,8 @@ html[lang="en"] [data-lang="ja"] {
 }
 
 .hero-phone-card:nth-child(2) {
-  transform: translateY(20px);
+  transform: translateY(-12px);
+  border-color: rgba(52, 211, 153, 0.42);
 }
 
 .hero-phone-card:hover {
@@ -411,7 +413,7 @@ html[lang="en"] [data-lang="ja"] {
 }
 
 .hero-phone-card:nth-child(2):hover {
-  transform: translateY(16px);
+  transform: translateY(-16px);
 }
 
 .hero-phone-card img {
@@ -1204,8 +1206,14 @@ code {
   .hero {
     padding: 44px 0 56px;
   }
+  .hero-phones {
+    gap: 8px;
+  }
+  .hero-phone-card {
+    border-radius: 12px;
+  }
   .hero-phone-card:nth-child(2) {
-    transform: translateY(10px);
+    transform: translateY(-6px);
   }
   .section {
     padding: 54px 0;
