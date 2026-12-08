@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chelshitan689.github.io/TacticalFootball/sitemap.xml
